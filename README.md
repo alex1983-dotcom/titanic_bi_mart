@@ -37,8 +37,8 @@
 ## 🚀 Как запустить проект локально
 1. Клонируйте репозиторий и перейдите в папку проекта:
    ```bash
-   git clone https://github.com
-   cd titanic-survival-analysis
+   git clone "https://github.com/alex1983-dotcom/titanic_bi_mart.git"
+   cd titanic_bi_mart
    ```
 2. Создайте и активируйте виртуальное окружение:
    ```bash
