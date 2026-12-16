@@ -1,6 +1,18 @@
 # Виртуальное окружение
 venv/
 .venv/
-
-# Переменные окружения
 env/
+
+# Секреты и переменные окружения (пароли от БД)
+.env
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Настройки IDE и ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
